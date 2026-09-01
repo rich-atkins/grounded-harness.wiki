@@ -1,0 +1,3 @@
+Welcome to the grounded-harness wiki!
+
+grounded-harness is an agent harness where evaluation is a runtime property: every run evaluated, every run resumable, every gate able to fail. It merges two earlier starters ([agent-eval-starter](https://github.com/rich-atkins/agent-eval-starter)'s eval-gate pattern, [resumable-llm-pipeline](https://github.com/rich-atkins/resumable-llm-pipeline)'s run discipline) with lessons measured out of a production pipeline migration and a judge-panel validation harness.
